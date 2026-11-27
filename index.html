@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marisol Bay – A Seaside Resort Defined by the Ocean</title>
+  <meta name="description" content="Marisol Bay is a beachfront resort of ocean villas, premium facilities and long sea views on the south coast of Lombok." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allison&family=Italiana&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <nav class="header-left">
+      <a href="#location">Find Us</a>
+      <a href="#stays">Stay</a>
+    </nav>
+    <a href="#top" class="logo" aria-label="Marisol Bay home">
+      <span class="logo-word">MARISOL</span>
+      <span class="logo-script">Bay</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ FULLSCREEN MENU ============ -->
+  <div class="menu-overlay" id="menu" aria-hidden="true">
+    <div class="menu-inner">
+      <ul class="menu-links">
+        <li><a href="#top"><small>01</small>Home</a></li>
+        <li><a href="#about"><small>02</small>About</a></li>
+        <li><a href="#stays"><small>03</small>Villas &amp; Suites</a></li>
+        <li><a href="#facilities"><small>04</small>Facilities</a></li>
+        <li><a href="#experiences"><small>05</small>Experiences</a></li>
+        <li><a href="#reserve"><small>06</small>Reservations</a></li>
+        <li><a href="#location"><small>07</small>Get in Touch</a></li>
+      </ul>
+      <div class="menu-side">
+        <p class="eyebrow light">Marisol Bay, Lombok</p>
+        <p class="script big">see you by the sea</p>
+        <p class="menu-contact">Jl. Pantai Selatan No. 8, Lombok<br />+62 370 000 888 · stay@marisolbay.example</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="content">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-label="A villa by the sea">
+      <div class="hero-media" data-parallax="0.25">
+        <img src="assets/img/hero-ocean.jpg" alt="Calm turquoise sea under a soft blue sky" />
+        <!-- tiny boat drifting on the horizon (ambient, loops forever) -->
+        <div class="boat-far" aria-hidden="true"><svg viewBox="0 0 200 160"><use href="#sailboat" /></svg></div>
+      </div>
+      <div class="hero-shade"></div>
+
+      <!-- reusable sailboat drawing -->
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="sailboat" viewBox="0 0 200 160">
+          <path d="M104 12 C132 40 160 78 176 112 L104 112 Z" fill="#ffffff" />
+          <path d="M96 22 C78 52 56 84 34 112 L96 112 Z" fill="#f6f1e8" />
+          <path d="M104 40 C122 60 140 84 150 104" stroke="rgba(15,10,103,.12)" stroke-width="2" fill="none" />
+          <line x1="100" y1="6" x2="100" y2="122" stroke="#0f0a67" stroke-width="3.5" stroke-linecap="round" />
+          <path d="M100 6 L120 11 L100 17 Z" fill="#aada9d" />
+          <path d="M8 120 L192 120 C186 134 176 146 160 150 L40 150 C26 146 14 134 8 120 Z" fill="#0f0a67" />
+          <path d="M16 128 L184 128" stroke="#aada9d" stroke-width="2.5" />
+        </symbol>
+      </svg>
+
+      <!-- the boat that sails across on load -->
+      <div class="boat" aria-hidden="true">
+        <span class="wake"></span>
+        <span class="wake w2"></span>
+        <svg class="boat-svg" viewBox="0 0 200 160"><use href="#sailboat" /></svg>
+        <span class="ripple"></span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="sr-only">Seaside Resort Living</span>
+        <svg viewBox="0 0 1000 300" aria-hidden="true">
+          <defs>
+            <!-- the arc gently rocks like a boat on the swell; the text rides along it -->
+            <path id="arc" d="M 60 270 Q 500 -10 940 270">
+              <animate attributeName="d" dur="7s" repeatCount="indefinite" calcMode="spline"
+                keySplines=".45 0 .55 1; .45 0 .55 1; .45 0 .55 1; .45 0 .55 1"
+                values="M 60 270 Q 500 -10 940 270;
+                        M 60 248 Q 500 8 940 286;
+                        M 60 266 Q 500 -26 940 266;
+                        M 60 286 Q 500 8 940 248;
+                        M 60 270 Q 500 -10 940 270" />
+            </path>
+            <!-- a soft band of light that sweeps across the letters -->
+            <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-400" y1="0" x2="0" y2="0">
+              <stop offset="0" stop-color="#fff" />
+              <stop offset="0.42" stop-color="#fff" />
+              <stop offset="0.5" stop-color="#d9f3cf" />
+              <stop offset="0.58" stop-color="#fff" />
+              <stop offset="1" stop-color="#fff" />
+              <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1400 0" dur="5s" begin="3.6s" repeatCount="indefinite" />
+            </linearGradient>
+          </defs>
+          <text fill="url(#shine)"><textPath href="#arc" startOffset="50%" text-anchor="middle">Seaside Resort Living<animate attributeName="startOffset" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1; .45 0 .55 1; .45 0 .55 1" values="50%;51%;49%;50%" /></textPath></text>
+        </svg>
+      </h1>
+      <p class="hero-sub hin i2">ocean villas · slow days · endless blue</p>
+      <div class="hero-cta hin i3">
+        <a href="#reserve" class="hbtn solid">Reserve Your Stay</a>
+        <a href="#stays" class="hbtn ghost">Explore Villas</a>
+      </div>
+      <a href="#about" class="scroll-cue hin i4" aria-label="Scroll down"><span></span></a>
+      <svg class="wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#fff" d="M0,70 C240,150 420,150 640,95 C860,40 1000,0 1200,30 C1320,48 1390,70 1440,85 L1440,160 L0,160 Z">
+          <animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1; .45 0 .55 1"
+            values="M0,70 C240,150 420,150 640,95 C860,40 1000,0 1200,30 C1320,48 1390,70 1440,85 L1440,160 L0,160 Z;
+                    M0,90 C220,120 460,160 680,110 C880,62 1040,20 1220,46 C1330,60 1400,62 1440,70 L1440,160 L0,160 Z;
+                    M0,70 C240,150 420,150 640,95 C860,40 1000,0 1200,30 C1320,48 1390,70 1440,85 L1440,160 L0,160 Z" />
+        </path>
+      </svg>
+    </section>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="manifesto" id="about" aria-label="What we believe in">
+      <img class="float f1" src="assets/img/cocktail.jpg" alt="" data-parallax="-0.08" />
+      <img class="float f2" src="assets/img/turtle.jpg" alt="" data-parallax="0.1" />
+      <img class="float f3" src="assets/img/loungers.jpg" alt="" data-parallax="-0.12" />
+      <div class="manifesto-inner">
+        <p class="eyebrow reveal">We believe in</p>
+        <h2 class="manifesto-title reveal">
+          <span class="line">Slow <em class="script">mornings</em></span>
+          <span class="line">Ocean Views Salt</span>
+          <span class="line"><em class="script">Air</em> Barefoot Days</span>
+        </h2>
+        <p class="script tagline reveal">sunlit by the shore</p>
+      </div>
+    </section>
+
+    <!-- ============ INTRO + GALLERY ============ -->
+    <section class="intro" aria-label="Marisol Bay in Lombok">
+      <div class="intro-head">
+        <p class="eyebrow reveal">Marisol Bay in Lombok</p>
+        <p class="intro-lead reveal">Arrival begins where the road ends and the bay opens up: warm sand, a long wooden jetty, and forty-two villas set along the water. Marisol Bay is a place for unhurried mornings, long swims, and nights that end with the sound of the tide.</p>
+      </div>
+      <div class="mosaic">
+        <figure class="m m1 reveal"><img src="assets/img/villa-walk.jpg" alt="White villa with a pergola path leading to the beach" /></figure>
+        <figure class="m m2 reveal"><img src="assets/img/aerial-palms.jpg" alt="Aerial view of palms along the shore" /></figure>
+        <figure class="m m3 reveal"><img src="assets/img/pier-boat.jpg" alt="Wooden pier and boat in turquoise water" /></figure>
+        <figure class="m m4 reveal"><img src="assets/img/deck-sea.jpg" alt="Wooden deck with table and chairs by the sea" /></figure>
+        <figure class="m m5 reveal"><img src="assets/img/palms-pool.jpg" alt="Palm trees around the resort pool" /></figure>
+        <figure class="m m6 reveal"><img src="assets/img/aerial-waves.jpg" alt="Turquoise waves on a sandy beach from above" /></figure>
+      </div>
+
+      <!-- breakfast slider -->
+      <div class="breakfast">
+        <div class="breakfast-text">
+          <h3 class="display-md reveal">Breakfast <em class="script green">at morning light</em></h3>
+          <p class="body reveal">Coffee from Sembalun, tropical fruit cut at the table, and something warm from the kitchen, served on your terrace or under the frangipani by the sand.</p>
+          <button class="counter" data-slider-next="bf" aria-label="Next breakfast image"><b data-count="bf">01</b><span>/ 05</span></button>
+        </div>
+        <div class="slider" data-slider="bf">
+          <div class="slide is-active"><img src="assets/img/breakfast-1.jpg" alt="Wooden table with breakfast plates" /></div>
+          <div class="slide"><img src="assets/img/breakfast-2.jpg" alt="Fruit plate and orange juice" /></div>
+          <div class="slide"><img src="assets/img/breakfast-3.jpg" alt="Pastries and fruit on a white table" /></div>
+          <div class="slide"><img src="assets/img/room-chairs.jpg" alt="Two chairs on a terrace facing the ocean" /></div>
+          <div class="slide"><img src="assets/img/wine-ocean.jpg" alt="Table set with glasses overlooking the ocean" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEELING (DARK) ============ -->
+    <section class="feeling" aria-label="The atmosphere">
+      <div class="feeling-media" data-parallax="0.18"><img src="assets/img/sunset-beach.jpg" alt="Sunset over a tropical beach with turquoise water" /></div>
+      <h2 class="feeling-title reveal">Come for the ocean <em class="script">stay for the feeling</em></h2>
+    </section>
+
+    <!-- ============ STAYS CAROUSEL ============ -->
+    <section class="stays" id="stays" aria-label="Villas and suites">
+      <div class="stays-text">
+        <p class="eyebrow reveal">Ways to stay by the water</p>
+        <div>
+          <h2 class="display-sm reveal">Villas by<br />the Sea <em class="script green">choose your view</em></h2>
+          <p class="body reveal">From over-water villas to garden suites a few steps from the sand, every room opens to the sea air. No two mornings look the same.</p>
+        </div>
+        <p class="small reveal">Private pools, sunset decks, outdoor showers and butler service shaped around you.</p>
+      </div>
+      <div class="stays-track-wrap">
+        <div class="stays-track" id="staysTrack">
+          <article class="card">
+            <div class="card-img"><img src="assets/img/overwater.jpg" alt="Over-water villas on the bay" /></div>
+            <div class="card-body"><h3>Over-Water<br />Villa</h3><p>Glass floor panels, a ladder straight into the lagoon, and the bay stretched out from bed.</p><span class="tags">120 m² / Lagoon / Sunset Deck</span></div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="assets/img/room-balcony.jpg" alt="Hotel room with a balcony overlooking the sea" /></div>
+            <div class="card-body"><h3>Ocean<br />Suite</h3><p>A king bed facing the horizon, a deep soaking tub and a balcony made for slow coffee.</p><span class="tags">75 m² / Sea View / Balcony</span></div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="assets/img/infinity-bay.jpg" alt="Infinity pool overlooking a blue bay" /></div>
+            <div class="card-body"><h3>Cliff Pool<br />Villa</h3><p>Your own infinity pool hanging over the bay, with islands floating on the skyline.</p><span class="tags">180 m² / Private Pool / Bay</span></div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="assets/img/room-curtains.jpg" alt="Golden light through sheer curtains" /></div>
+            <div class="card-body"><h3>Beach<br />Bungalow</h3><p>Sheer curtains, sand underfoot and the first light of day settling across the floor.</p><span class="tags">60 m² / Beachfront / Garden</span></div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="assets/img/overwater-sunset.jpg" alt="Over-water house at sunset" /></div>
+            <div class="card-body"><h3>Sunset<br />Residence</h3><p>Two bedrooms, a long dining deck and a private chef for evenings that run late.</p><span class="tags">240 m² / Family / Chef</span></div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="assets/img/overwater-deck.jpg" alt="Wooden deck over the water" /></div>
+            <div class="card-body"><h3>Lagoon<br />Retreat</h3><p>A quiet corner at the end of the jetty, with nothing but water on three sides.</p><span class="tags">95 m² / Jetty / Lagoon</span></div>
+          </article>
+        </div>
+        <div class="stays-controls">
+          <button class="counter" id="staysCounter" aria-label="Next villa"><b>01</b><span>/ 06</span></button>
+          <div class="arrows">
+            <button class="arrow" id="staysPrev" aria-label="Previous villa">&#8592;</button>
+            <button class="arrow" id="staysNext" aria-label="Next villa">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SUNDOWNER (CREAM) ============ -->
+    <section class="sundowner" aria-label="Sundowner hour">
+      <img class="sd-left" src="assets/img/wine-glass.jpg" alt="Two glasses of wine on a table" data-parallax="-0.08" />
+      <img class="sd-right" src="assets/img/lights-shore.jpg" alt="Umbrellas and lights along the shore at night" data-parallax="0.08" />
+      <div class="sd-center">
+        <p class="eyebrow reveal">When the afternoon softens</p>
+        <h2 class="giant reveal">Sundowner</h2>
+        <div class="sd-img reveal"><img src="assets/img/sunset-palms.jpg" alt="Palm silhouettes at golden hour" /></div>
+        <p class="body sd-copy reveal">Sundowner marks the turn of the day at our beach bar: something cold in hand, the last of the sun on the water, and no reason to leave just yet.</p>
+      </div>
+    </section>
+
+    <!-- ============ FACILITIES ============ -->
+    <section class="facilities" id="facilities" aria-label="Premium facilities">
+      <div class="fac-head">
+        <h2 class="display-sm reveal">Made for staying <em class="script green">every reason to linger</em></h2>
+        <p class="eyebrow reveal">Premium facilities</p>
+      </div>
+      <div class="fac-row">
+        <a class="fac reveal" href="#experiences"><img src="assets/img/infinity-sunset.jpg" alt="Infinity pool at sunset" /><span class="num">01</span><span class="fac-label">Infinity Pool<small>Pool / Ocean / All Day</small></span></a>
+        <a class="fac reveal" href="#experiences"><img src="assets/img/spa-lounge.jpg" alt="Spa lounge chairs" /><span class="num">02</span><span class="fac-label">Tide Spa<small>Massage / Steam / Rituals</small></span></a>
+        <a class="fac reveal" href="#experiences"><img src="assets/img/dinner-table.jpg" alt="Dinner table with white tablecloth" /><span class="num">03</span><span class="fac-label">Shore Dining<small>Seafood / Chef / Table</small></span></a>
+        <a class="fac reveal" href="#experiences"><img src="assets/img/snorkel.jpg" alt="Snorkeling above coral" /><span class="num">04</span><span class="fac-label">Reef Club<small>Snorkel / Dive / Paddle</small></span></a>
+        <a class="fac reveal" href="#experiences"><img src="assets/img/yoga-sunset.jpg" alt="Yoga on the beach at sunset" /><span class="num">05</span><span class="fac-label">Beach Yoga<small>Breath / Sunrise / Sand</small></span></a>
+      </div>
+    </section>
+
+    <!-- ============ DAY / NIGHT ============ -->
+    <section class="daynight" aria-label="Day and night">
+      <figure class="dn">
+        <img src="assets/img/aerial-umbrellas.jpg" alt="Aerial view of a beach with umbrellas" />
+        <figcaption><span class="display-lg">Day lingers</span><em class="script">into golden hour</em></figcaption>
+      </figure>
+      <figure class="dn">
+        <img src="assets/img/bonfire.jpg" alt="Friends around a beach bonfire at sunset" />
+        <figcaption><span class="display-lg">Night unfolds</span><em class="script">fire, music, sea air</em></figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ EXPERIENCES ============ -->
+    <section class="experiences" id="experiences" aria-label="Signature experiences">
+      <div class="exp-list">
+        <p class="eyebrow">Signature Experiences</p>
+        <p class="small">Six rituals shaped by sunrise, salt water and slow evenings.</p>
+        <h2 class="display-sm">The Island <em class="script green">moments to remember</em></h2>
+        <ol id="expList">
+          <li class="is-active" data-i="0"><span>01</span>Sunrise Sail</li>
+          <li data-i="1"><span>02</span>Reef &amp; Turtles</li>
+          <li data-i="2"><span>03</span>Ocean Spa Ritual</li>
+          <li data-i="3"><span>04</span>Long Table Dinner</li>
+          <li data-i="4"><span>05</span>Bonfire Nights</li>
+          <li data-i="5"><span>06</span>Private Jetty Picnic</li>
+        </ol>
+      </div>
+      <div class="exp-stage" id="expStage">
+        <div class="exp-img"><img id="expImg" src="assets/img/sailboat.jpg" alt="" /></div>
+        <div class="exp-detail">
+          <h3 id="expTitle" class="display-md">Sunrise <br />Sail</h3>
+          <p id="expScript" class="script green">set out at first light</p>
+          <p id="expCopy" class="body">Daily, 05:30. A wooden sailboat, warm coffee in a flask and the bay all to yourself as the sky turns from violet to gold.</p>
+          <p id="expMeta" class="small tags">Daily / Sunrise / Two Hours</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVE CTA ============ -->
+    <section class="reserve" id="reserve" aria-label="Reserve your stay">
+      <div class="reserve-media" data-parallax="0.15"><img src="assets/img/golden-sea.jpg" alt="Calm sea under golden clouds" /></div>
+      <div class="reserve-inner">
+        <h2 class="reserve-title reveal">Your villa awaits <em class="script">by the waves</em></h2>
+        <form class="booking reveal" id="booking">
+          <label>Check in<input type="date" name="in" required /></label>
+          <label>Check out<input type="date" name="out" required /></label>
+          <label>Guests
+            <select name="guests"><option>2 Adults</option><option>1 Adult</option><option>2 Adults, 1 Child</option><option>2 Adults, 2 Children</option><option>4 Adults</option></select>
+          </label>
+          <button type="submit" class="btn">Reserve Your Stay</button>
+        </form>
+        <p class="booking-msg" id="bookingMsg" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="location">
+    <div class="footer-head">
+      <h2 class="footer-title">The World of Marisol</h2>
+      <p class="script footer-script">Where it all comes together</p>
+    </div>
+    <div class="footer-grid">
+      <div class="fcol"><h3>Our Story</h3><p>Marisol Bay began with a single beach house and a belief that the sea should be the first thing you see each morning.</p><a href="#about">Explore the Bay</a></div>
+      <div class="fcol"><h3>Gallery</h3><p>Explore the villas, the details and the light that make every day by the water feel unhurried.</p><a href="#stays">View Gallery</a></div>
+      <div class="fcol"><h3>Experiences</h3><p>Sailing at sunrise, reef swims, spa rituals and long dinners under the stars.</p><a href="#experiences">Explore Experiences</a></div>
+      <div class="fcol"><h3>Plan Your Visit</h3><p>Forty minutes from Lombok International Airport. Transfers, private boats and arrivals arranged for you.</p><a href="#reserve">Book a Villa</a></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-logo"><span class="logo-word">MARISOL</span><span class="logo-script">Bay</span></div>
+      <p class="footer-contact">Jl. Pantai Selatan No. 8, Lombok, Indonesia · +62 370 000 888 · stay@marisolbay.example</p>
+      <div class="socials">
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+      <p class="copy">© 2026 Marisol Bay Resort. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
